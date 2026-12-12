@@ -1,0 +1,78 @@
+# Builds LangCore Live2D Studio with this package's character as the default
+# and publishes it to GitHub Pages on every push to main.
+name: Deploy demo to GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+    inputs:
+      studio_ref:
+        description: 'Studio commit, tag or branch to build (empty = pinned STUDIO_REF)'
+        required: false
+        default: ''
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+env:
+  STUDIO_REPO: Misakago/langcore-live2d-studio
+  # Pinned so an upstream change cannot break the demo; bump it to update the Studio.
+  STUDIO_REF: ba5e0d0c071e2b4125379a43a117dff8f69e9dc2
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out this package
+        uses: actions/checkout@v7
+
+      - name: Check out LangCore Live2D Studio
+        uses: actions/checkout@v7
+        with:
+          repository: ${{ env.STUDIO_REPO }}
+          ref: ${{ inputs.studio_ref || env.STUDIO_REF }}
+          path: studio
+          persist-credentials: false
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: studio/package-lock.json
+
+      - name: Install Studio dependencies
+        working-directory: studio
+        run: npm ci
+        env:
+          # Electron is only for the desktop pet, which a static site cannot use.
+          ELECTRON_SKIP_BINARY_DOWNLOAD: '1'
+
+      - name: Add the character to the Studio
+        run: node tools/build-demo.mjs studio --source-url "https://github.com/${{ github.repository }}"
+
+      - name: Check packs and build
+        working-directory: studio
+        run: |
+          npm run check:packs
+          npm run build
+
+      - uses: actions/upload-pages-artifact@v5
+        with:
+          path: studio/dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v5

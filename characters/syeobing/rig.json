@@ -1,0 +1,584 @@
+{
+  "schema": 2,
+  "modelName": "syeobing-gemini-web-rig",
+  "version": "0.1.0",
+  "headPivot": [
+    573,
+    430
+  ],
+  "neckPivot": [
+    573,
+    455
+  ],
+  "eyeLCenter": [
+    638,
+    333
+  ],
+  "eyeRCenter": [
+    497,
+    333
+  ],
+  "mouthCenter": [
+    575,
+    390
+  ],
+  "bust": false,
+  "canvasWidth": 1152,
+  "canvasHeight": 1536,
+  "parts": [
+    {
+      "id": "back_hair",
+      "name": "Back Hair",
+      "nameZh": "后发",
+      "group": "hair",
+      "zIndex": 0,
+      "pivot": [
+        573,
+        200
+      ],
+      "meshCols": 16,
+      "meshRows": 14,
+      "src": "./characters/syeobing/parts/back_hair.png",
+      "bounds": {
+        "x": 97,
+        "y": 84,
+        "w": 955,
+        "h": 947
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "body_inner",
+      "name": "Body & Dress",
+      "nameZh": "身体与连衣裙",
+      "group": "body",
+      "zIndex": 1,
+      "pivot": [
+        573,
+        760
+      ],
+      "meshCols": 16,
+      "meshRows": 36,
+      "src": "./characters/syeobing/parts/body_inner.png",
+      "bounds": {
+        "x": 230,
+        "y": 424,
+        "w": 694,
+        "h": 1091
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_R",
+      "name": "Arm R",
+      "nameZh": "右臂",
+      "group": "body",
+      "zIndex": 2,
+      "pivot": [
+        480,
+        503
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/syeobing/parts/arm_R.png",
+      "bounds": {
+        "x": 178,
+        "y": 472,
+        "w": 333,
+        "h": 418
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "arm_L",
+      "name": "Arm L",
+      "nameZh": "左臂",
+      "group": "body",
+      "zIndex": 3,
+      "pivot": [
+        670,
+        503
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/syeobing/parts/arm_L.png",
+      "bounds": {
+        "x": 640,
+        "y": 473,
+        "w": 336,
+        "h": 418
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "face_base",
+      "name": "Face Base",
+      "nameZh": "脸底",
+      "group": "head",
+      "zIndex": 4,
+      "pivot": [
+        573,
+        430
+      ],
+      "meshCols": 14,
+      "meshRows": 14,
+      "src": "./characters/syeobing/parts/face_base.png",
+      "bounds": {
+        "x": 434,
+        "y": 134,
+        "w": 283,
+        "h": 310
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_sclera",
+      "name": "Eye R Sclera",
+      "nameZh": "眼白",
+      "group": "face",
+      "zIndex": 5,
+      "pivot": [
+        497,
+        333
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/eye_R_sclera.png",
+      "bounds": {
+        "x": 472,
+        "y": 315,
+        "w": 74,
+        "h": 51
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_iris",
+      "name": "Eye R Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 6,
+      "pivot": [
+        497,
+        333
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/syeobing/parts/eye_R_iris.png",
+      "bounds": {
+        "x": 485,
+        "y": 313,
+        "w": 56,
+        "h": 53
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_highlight_main",
+      "name": "Eye R Highlight",
+      "nameZh": "高光",
+      "group": "face",
+      "zIndex": 7,
+      "pivot": [
+        497,
+        333
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/eye_R_highlight_main.png",
+      "bounds": {
+        "x": 491,
+        "y": 316,
+        "w": 40,
+        "h": 45
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_R_sclera"
+    },
+    {
+      "id": "eye_R_lashes_lower",
+      "name": "Eye R Lower Lashes",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 8,
+      "pivot": [
+        497,
+        333
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/syeobing/parts/eye_R_lashes_lower.png",
+      "bounds": {
+        "x": 479,
+        "y": 353,
+        "w": 55,
+        "h": 16
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_lashes_upper",
+      "name": "Eye R Upper Lashes",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 9,
+      "pivot": [
+        497,
+        333
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/eye_R_lashes_upper.png",
+      "bounds": {
+        "x": 451,
+        "y": 299,
+        "w": 92,
+        "h": 59
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_R_closed",
+      "name": "Eye R Closed",
+      "nameZh": "闭眼",
+      "group": "face",
+      "zIndex": 10,
+      "pivot": [
+        497,
+        333
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/eye_R_closed.png",
+      "bounds": {
+        "x": 445,
+        "y": 302,
+        "w": 101,
+        "h": 69
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_sclera",
+      "name": "Eye L Sclera",
+      "nameZh": "眼白",
+      "group": "face",
+      "zIndex": 11,
+      "pivot": [
+        638,
+        333
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/eye_L_sclera.png",
+      "bounds": {
+        "x": 601,
+        "y": 315,
+        "w": 73,
+        "h": 51
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_iris",
+      "name": "Eye L Iris",
+      "nameZh": "虹膜",
+      "group": "face",
+      "zIndex": 12,
+      "pivot": [
+        638,
+        333
+      ],
+      "meshCols": 6,
+      "meshRows": 6,
+      "src": "./characters/syeobing/parts/eye_L_iris.png",
+      "bounds": {
+        "x": 606,
+        "y": 313,
+        "w": 56,
+        "h": 53
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_highlight_main",
+      "name": "Eye L Highlight",
+      "nameZh": "高光",
+      "group": "face",
+      "zIndex": 13,
+      "pivot": [
+        638,
+        333
+      ],
+      "meshCols": 4,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/eye_L_highlight_main.png",
+      "bounds": {
+        "x": 613,
+        "y": 317,
+        "w": 39,
+        "h": 44
+      },
+      "visible": true,
+      "opacity": 1,
+      "clipBy": "eye_L_sclera"
+    },
+    {
+      "id": "eye_L_lashes_lower",
+      "name": "Eye L Lower Lashes",
+      "nameZh": "下睫毛",
+      "group": "face",
+      "zIndex": 14,
+      "pivot": [
+        638,
+        333
+      ],
+      "meshCols": 6,
+      "meshRows": 2,
+      "src": "./characters/syeobing/parts/eye_L_lashes_lower.png",
+      "bounds": {
+        "x": 612,
+        "y": 353,
+        "w": 55,
+        "h": 16
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_lashes_upper",
+      "name": "Eye L Upper Lashes",
+      "nameZh": "上睫毛",
+      "group": "face",
+      "zIndex": 15,
+      "pivot": [
+        638,
+        333
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/eye_L_lashes_upper.png",
+      "bounds": {
+        "x": 603,
+        "y": 300,
+        "w": 87,
+        "h": 58
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "eye_L_closed",
+      "name": "Eye L Closed",
+      "nameZh": "闭眼",
+      "group": "face",
+      "zIndex": 16,
+      "pivot": [
+        638,
+        333
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/eye_L_closed.png",
+      "bounds": {
+        "x": 593,
+        "y": 303,
+        "w": 97,
+        "h": 69
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_lip_open",
+      "name": "Mouth Open",
+      "nameZh": "张嘴",
+      "group": "face",
+      "zIndex": 17,
+      "pivot": [
+        575,
+        390
+      ],
+      "meshCols": 8,
+      "meshRows": 6,
+      "src": "./characters/syeobing/parts/mouth_lip_open.png",
+      "bounds": {
+        "x": 555,
+        "y": 366,
+        "w": 40,
+        "h": 48
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "mouth_closed",
+      "name": "Mouth Closed",
+      "nameZh": "闭嘴",
+      "group": "face",
+      "zIndex": 18,
+      "pivot": [
+        575,
+        390
+      ],
+      "meshCols": 8,
+      "meshRows": 4,
+      "src": "./characters/syeobing/parts/mouth_closed.png",
+      "bounds": {
+        "x": 558,
+        "y": 386,
+        "w": 34,
+        "h": 12
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_R",
+      "name": "Side Lock R",
+      "nameZh": "右鬓发",
+      "group": "hair",
+      "zIndex": 19,
+      "pivot": [
+        380,
+        269
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/syeobing/parts/hair_side_R.png",
+      "bounds": {
+        "x": 247,
+        "y": 246,
+        "w": 267,
+        "h": 440
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_side_L",
+      "name": "Side Lock L",
+      "nameZh": "左鬓发",
+      "group": "hair",
+      "zIndex": 20,
+      "pivot": [
+        761,
+        271
+      ],
+      "meshCols": 10,
+      "meshRows": 14,
+      "src": "./characters/syeobing/parts/hair_side_L.png",
+      "bounds": {
+        "x": 630,
+        "y": 248,
+        "w": 263,
+        "h": 427
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "earring_R",
+      "name": "Anchor Earring R",
+      "nameZh": "右锚耳坠",
+      "group": "head",
+      "zIndex": 21,
+      "pivot": [
+        474.5,
+        395
+      ],
+      "meshCols": 4,
+      "meshRows": 6,
+      "src": "./characters/syeobing/parts/earring_R.png",
+      "bounds": {
+        "x": 454,
+        "y": 389,
+        "w": 42,
+        "h": 62
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "earring_L",
+      "name": "Anchor Earring L",
+      "nameZh": "左锚耳坠",
+      "group": "head",
+      "zIndex": 22,
+      "pivot": [
+        681,
+        395
+      ],
+      "meshCols": 4,
+      "meshRows": 6,
+      "src": "./characters/syeobing/parts/earring_L.png",
+      "bounds": {
+        "x": 664,
+        "y": 389,
+        "w": 35,
+        "h": 58
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "hair_bangs",
+      "name": "Bangs",
+      "nameZh": "刘海",
+      "group": "hair",
+      "zIndex": 23,
+      "pivot": [
+        573,
+        151
+      ],
+      "meshCols": 14,
+      "meshRows": 12,
+      "src": "./characters/syeobing/parts/hair_bangs.png",
+      "bounds": {
+        "x": 437,
+        "y": 119,
+        "w": 272,
+        "h": 273
+      },
+      "visible": true,
+      "opacity": 1
+    },
+    {
+      "id": "headdress_beret",
+      "name": "Anchor Beret",
+      "nameZh": "锚饰贝雷帽",
+      "group": "accessory",
+      "zIndex": 24,
+      "pivot": [
+        634.5,
+        199
+      ],
+      "meshCols": 10,
+      "meshRows": 8,
+      "src": "./characters/syeobing/parts/headdress_beret.png",
+      "bounds": {
+        "x": 434,
+        "y": 13,
+        "w": 402,
+        "h": 372
+      },
+      "visible": true,
+      "opacity": 1
+    }
+  ]
+}

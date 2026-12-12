@@ -1,0 +1,59 @@
+{
+  "schema": 1,
+  "id": "syeobing",
+  "order": 99,
+  "accent": "#9B7FD4",
+  "assetBase": ".",
+  "rig": "rig.json",
+  "avatar": {
+    "candidates": [
+      "avatar.png",
+      "parts/face_base.png"
+    ],
+    "badgeStyle": "portrait"
+  },
+  "render": {
+    "bangsShadow": {
+      "alpha": 0.1,
+      "offsetY": 9
+    }
+  },
+  "license": "LicenseRef-Syeobing-Art",
+  "i18n": {
+    "zh-CN": {
+      "name": "Syeobing",
+      "studioTitle": "Syeobing Studio",
+      "tagline": "紫色水手贝雷少女",
+      "featureHint": "长卷发与锚饰贝雷帽随动作摆动",
+      "keywords": "syeobing 셔빙 紫发 水手服 贝雷帽 换角色 switch character"
+    },
+    "zh-TW": {
+      "name": "Syeobing",
+      "studioTitle": "Syeobing Studio",
+      "tagline": "紫色水手貝雷少女",
+      "featureHint": "長捲髮與錨飾貝雷帽隨動作擺動",
+      "keywords": "syeobing 셔빙 紫髮 水手服 貝雷帽 換角色 switch character"
+    },
+    "en": {
+      "name": "Syeobing",
+      "studioTitle": "Syeobing Studio",
+      "tagline": "Lilac Sailor Beret Girl",
+      "featureHint": "Long wavy hair and the anchor beret sway as she moves",
+      "keywords": "syeobing lilac sailor beret wavy hair switch character"
+    },
+    "ja": {
+      "name": "シャビン",
+      "studioTitle": "シャビン Studio",
+      "tagline": "ライラックのセーラーベレー少女",
+      "featureHint": "長いウェーブヘアと錨のベレー帽が動きに合わせて揺れる",
+      "keywords": "シャビン syeobing ライラック セーラー ベレー帽 キャラ切替"
+    },
+    "ko": {
+      "name": "셔빙",
+      "studioTitle": "셔빙 Studio",
+      "tagline": "라일락 세일러 베레모 소녀",
+      "featureHint": "긴 웨이브 머리와 닻 장식 베레모가 움직임에 따라 흔들립니다",
+      "keywords": "셔빙 syeobing 라일락 세일러 베레모 웨이브 캐릭터 전환"
+    }
+  }
+}

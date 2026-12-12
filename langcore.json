@@ -1,0 +1,18 @@
+{
+  "schema": 1,
+  "name": {
+    "en": "Syeobing",
+    "ko": "셔빙",
+    "ja": "シャビン",
+    "zh-CN": "Syeobing",
+    "zh-TW": "Syeobing"
+  },
+  "description": "Syeobing (셔빙): a lilac sailor-beret girl rig for LangCore Live2D Studio.",
+  "author": "YuHw81",
+  "license": "LicenseRef-Syeobing-Art",
+  "characters": [
+    {
+      "pack": "characters/syeobing/pack.json"
+    }
+  ]
+}
