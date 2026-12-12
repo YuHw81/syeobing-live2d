@@ -38,7 +38,7 @@ iPhone VTube Studio 연동은 iPhone과 PC가 같은 Wi-Fi에 있어야 합니�
 | 경로 | 내용 |
 | --- | --- |
 | `langcore.json` | Studio가 `?pkg=`로 읽는 패키지 목록 |
-| `characters/syeobing/` | `pack.json`, `rig.json`, `avatar.png`, `parts/` (레이어 25장) |
+| `characters/syeobing/` | `pack.json`, `rig.json`, `avatar.png`, `parts/` (레이어 25장, 파일 이름의 해시는 내용이 바뀌면 함께 바뀌어 CDN에 예전 이미지가 남지 않게 함) |
 | `tools/build-demo.mjs` | Studio에 캐릭터를 넣고 기본 캐릭터로 지정하는 스크립트 |
 | `.github/workflows/pages.yml` | `main`에 푸시하면 데모를 빌드해 GitHub Pages에 배포 |
 

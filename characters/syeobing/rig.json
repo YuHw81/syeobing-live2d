@@ -38,7 +38,7 @@
       ],
       "meshCols": 16,
       "meshRows": 14,
-      "src": "./characters/syeobing/parts/back_hair.png",
+      "src": "./characters/syeobing/parts/back_hair.91e0261b.png",
       "bounds": {
         "x": 97,
         "y": 84,
@@ -60,7 +60,7 @@
       ],
       "meshCols": 16,
       "meshRows": 36,
-      "src": "./characters/syeobing/parts/body_inner.png",
+      "src": "./characters/syeobing/parts/body_inner.d054a239.png",
       "bounds": {
         "x": 230,
         "y": 424,
@@ -82,7 +82,7 @@
       ],
       "meshCols": 10,
       "meshRows": 14,
-      "src": "./characters/syeobing/parts/arm_R.png",
+      "src": "./characters/syeobing/parts/arm_R.56bfd856.png",
       "bounds": {
         "x": 178,
         "y": 500,
@@ -104,7 +104,7 @@
       ],
       "meshCols": 10,
       "meshRows": 14,
-      "src": "./characters/syeobing/parts/arm_L.png",
+      "src": "./characters/syeobing/parts/arm_L.ca5fee38.png",
       "bounds": {
         "x": 659,
         "y": 501,
@@ -126,7 +126,7 @@
       ],
       "meshCols": 14,
       "meshRows": 14,
-      "src": "./characters/syeobing/parts/face_base.png",
+      "src": "./characters/syeobing/parts/face_base.47ba4303.png",
       "bounds": {
         "x": 434,
         "y": 134,
@@ -148,7 +148,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/eye_R_sclera.png",
+      "src": "./characters/syeobing/parts/eye_R_sclera.da53948e.png",
       "bounds": {
         "x": 472,
         "y": 315,
@@ -170,7 +170,7 @@
       ],
       "meshCols": 6,
       "meshRows": 6,
-      "src": "./characters/syeobing/parts/eye_R_iris.png",
+      "src": "./characters/syeobing/parts/eye_R_iris.6983ca55.png",
       "bounds": {
         "x": 485,
         "y": 313,
@@ -193,7 +193,7 @@
       ],
       "meshCols": 4,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/eye_R_highlight_main.png",
+      "src": "./characters/syeobing/parts/eye_R_highlight_main.fd0cbe8d.png",
       "bounds": {
         "x": 491,
         "y": 316,
@@ -216,7 +216,7 @@
       ],
       "meshCols": 6,
       "meshRows": 2,
-      "src": "./characters/syeobing/parts/eye_R_lashes_lower.png",
+      "src": "./characters/syeobing/parts/eye_R_lashes_lower.298e3e95.png",
       "bounds": {
         "x": 479,
         "y": 353,
@@ -238,7 +238,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/eye_R_lashes_upper.png",
+      "src": "./characters/syeobing/parts/eye_R_lashes_upper.ea691aec.png",
       "bounds": {
         "x": 451,
         "y": 299,
@@ -260,7 +260,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/eye_R_closed.png",
+      "src": "./characters/syeobing/parts/eye_R_closed.e12306c7.png",
       "bounds": {
         "x": 445,
         "y": 302,
@@ -282,7 +282,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/eye_L_sclera.png",
+      "src": "./characters/syeobing/parts/eye_L_sclera.bd66d89d.png",
       "bounds": {
         "x": 601,
         "y": 315,
@@ -304,7 +304,7 @@
       ],
       "meshCols": 6,
       "meshRows": 6,
-      "src": "./characters/syeobing/parts/eye_L_iris.png",
+      "src": "./characters/syeobing/parts/eye_L_iris.4ea184b4.png",
       "bounds": {
         "x": 606,
         "y": 313,
@@ -327,7 +327,7 @@
       ],
       "meshCols": 4,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/eye_L_highlight_main.png",
+      "src": "./characters/syeobing/parts/eye_L_highlight_main.5a41c0c1.png",
       "bounds": {
         "x": 613,
         "y": 317,
@@ -350,7 +350,7 @@
       ],
       "meshCols": 6,
       "meshRows": 2,
-      "src": "./characters/syeobing/parts/eye_L_lashes_lower.png",
+      "src": "./characters/syeobing/parts/eye_L_lashes_lower.27690cf5.png",
       "bounds": {
         "x": 612,
         "y": 353,
@@ -372,7 +372,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/eye_L_lashes_upper.png",
+      "src": "./characters/syeobing/parts/eye_L_lashes_upper.c1047c9a.png",
       "bounds": {
         "x": 603,
         "y": 300,
@@ -394,7 +394,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/eye_L_closed.png",
+      "src": "./characters/syeobing/parts/eye_L_closed.e63ccec2.png",
       "bounds": {
         "x": 593,
         "y": 303,
@@ -416,7 +416,7 @@
       ],
       "meshCols": 8,
       "meshRows": 6,
-      "src": "./characters/syeobing/parts/mouth_lip_open.png",
+      "src": "./characters/syeobing/parts/mouth_lip_open.42e5b359.png",
       "bounds": {
         "x": 555,
         "y": 366,
@@ -438,7 +438,7 @@
       ],
       "meshCols": 8,
       "meshRows": 4,
-      "src": "./characters/syeobing/parts/mouth_closed.png",
+      "src": "./characters/syeobing/parts/mouth_closed.26062d09.png",
       "bounds": {
         "x": 558,
         "y": 386,
@@ -460,7 +460,7 @@
       ],
       "meshCols": 10,
       "meshRows": 14,
-      "src": "./characters/syeobing/parts/hair_side_R.png",
+      "src": "./characters/syeobing/parts/hair_side_R.1f3809c4.png",
       "bounds": {
         "x": 247,
         "y": 246,
@@ -482,7 +482,7 @@
       ],
       "meshCols": 10,
       "meshRows": 14,
-      "src": "./characters/syeobing/parts/hair_side_L.png",
+      "src": "./characters/syeobing/parts/hair_side_L.42fa880f.png",
       "bounds": {
         "x": 630,
         "y": 248,
@@ -504,7 +504,7 @@
       ],
       "meshCols": 4,
       "meshRows": 6,
-      "src": "./characters/syeobing/parts/earring_R.png",
+      "src": "./characters/syeobing/parts/earring_R.5661bab0.png",
       "bounds": {
         "x": 454,
         "y": 389,
@@ -526,7 +526,7 @@
       ],
       "meshCols": 4,
       "meshRows": 6,
-      "src": "./characters/syeobing/parts/earring_L.png",
+      "src": "./characters/syeobing/parts/earring_L.6396ef9d.png",
       "bounds": {
         "x": 664,
         "y": 389,
@@ -548,7 +548,7 @@
       ],
       "meshCols": 14,
       "meshRows": 12,
-      "src": "./characters/syeobing/parts/hair_bangs.png",
+      "src": "./characters/syeobing/parts/hair_bangs.905c91bd.png",
       "bounds": {
         "x": 437,
         "y": 119,
@@ -570,7 +570,7 @@
       ],
       "meshCols": 10,
       "meshRows": 8,
-      "src": "./characters/syeobing/parts/headdress_beret.png",
+      "src": "./characters/syeobing/parts/headdress_beret.7ae7a75d.png",
       "bounds": {
         "x": 434,
         "y": 13,
