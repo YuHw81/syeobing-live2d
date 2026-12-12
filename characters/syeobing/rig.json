@@ -85,9 +85,9 @@
       "src": "./characters/syeobing/parts/arm_R.png",
       "bounds": {
         "x": 178,
-        "y": 472,
-        "w": 333,
-        "h": 418
+        "y": 500,
+        "w": 315,
+        "h": 390
       },
       "visible": true,
       "opacity": 1
@@ -106,10 +106,10 @@
       "meshRows": 14,
       "src": "./characters/syeobing/parts/arm_L.png",
       "bounds": {
-        "x": 640,
-        "y": 473,
-        "w": 336,
-        "h": 418
+        "x": 659,
+        "y": 501,
+        "w": 317,
+        "h": 390
       },
       "visible": true,
       "opacity": 1
